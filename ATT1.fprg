@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ATT1"/>
+        <attribute name="authors" value="1DEVSESI46A"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-03-11 04:56:23 "/>
+        <attribute name="created" value="MURFVlNFU0k0NkE7RUNGUDUwN0QxMzE5NTk0OzIwMjYtMDMtMTE7IjA0OjMzOjM5ICI7MjgyMQ=="/>
+        <attribute name="edited" value="MURFVlNFU0k0NkE7RUNGUDUwN0QxMzE5NTk0OzIwMjYtMDMtMTE7IjA0OjU2OjIzICI7MTsyOTI3"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="ENTRADA" type="String" array="False" size=""/>
+            <output expression="&quot;OLA QUAL SEU NOME&quot;" newline="True"/>
+            <input variable="ENTRADA"/>
+            <output expression="&quot;OLA &quot; &amp; ENTRADA" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

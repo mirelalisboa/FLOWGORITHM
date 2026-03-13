@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ATT3"/>
+        <attribute name="authors" value="1DEVSESI46A"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-03-13 01:50:21 "/>
+        <attribute name="created" value="MURFVlNFU0k0NkE7RUNGUDUwN0QxMzE5NTk0OzIwMjYtMDMtMTM7IjAxOjIwOjE5ICI7MjgxNA=="/>
+        <attribute name="edited" value="MURFVlNFU0k0NkE7RUNGUDUwN0QxMzE5NTk0OzIwMjYtMDMtMTM7IjAxOjUwOjIxICI7MzsyOTIw"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="NUMERO" type="Integer" array="False" size=""/>
+            <output expression="&quot;DEFINA NOTA1&quot;" newline="True"/>
+            <input variable="NUMERO"/>
+            <declare name="NUMERO1" type="Integer" array="False" size=""/>
+            <output expression="&quot;DEFINA NOTA2&quot;" newline="True"/>
+            <input variable="NUMERO1"/>
+            <declare name="MEDIA" type="Integer" array="False" size=""/>
+            <assign variable="MEDIA" expression="(NUMERO + NUMERO1)/2"/>
+            <output expression="&quot;SUA MEDIA E&quot; &amp; MEDIA" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
